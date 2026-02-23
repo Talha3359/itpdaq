@@ -1,0 +1,21 @@
+{
+  "nav": {
+    "markets": "Mercados",
+    "stocks": "Acciones",
+    "etfs": "ETFs",
+    "crypto": "Cripto",
+    "learn": "Aprender",
+    "pricing": "Precios",
+    "login": "Iniciar Sesión",
+    "signup": "Registrarse",
+    "logout": "Cerrar Sesión",
+    "dashboard": "Panel",
+    "profile": "Perfil"
+  },
+  "hero": {
+    "title": "Invierte de forma más inteligente con",
+    "subtitle": "Tu plataforma integral de inversión y trading. Explora mercados, construye carteras y alcanza tus objetivos financieros.",
+    "startButton": "Comenzar a Explorar",
+    "marketsButton": "Ver Mercados"
+  }
+}

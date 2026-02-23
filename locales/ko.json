@@ -1,0 +1,21 @@
+{
+  "nav": {
+    "markets": "시장",
+    "stocks": "주식",
+    "etfs": "ETF",
+    "crypto": "암호화폐",
+    "learn": "학습",
+    "pricing": "가격",
+    "login": "로그인",
+    "signup": "가입하기",
+    "logout": "로그아웃",
+    "dashboard": "대시보드",
+    "profile": "프로필"
+  },
+  "hero": {
+    "title": "더 스마트하게 투자하세요",
+    "subtitle": "포괄적인 투자 및 거래 플랫폼입니다. 시장을 탐색하고 포트폴리오를 구축하며 재무 목표를 달성하세요.",
+    "startButton": "탐색 시작",
+    "marketsButton": "시장 보기"
+  }
+}

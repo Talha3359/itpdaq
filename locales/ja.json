@@ -1,0 +1,21 @@
+{
+  "nav": {
+    "markets": "市場",
+    "stocks": "株式",
+    "etfs": "ETF",
+    "crypto": "暗号資産",
+    "learn": "学ぶ",
+    "pricing": "価格",
+    "login": "ログイン",
+    "signup": "登録",
+    "logout": "ログアウト",
+    "dashboard": "ダッシュボード",
+    "profile": "プロフィール"
+  },
+  "hero": {
+    "title": "よりスマートに投資する",
+    "subtitle": "包括的な投資および取引プラットフォーム。市場を探索し、ポートフォリオを構築し、財務目標を達成します。",
+    "startButton": "探索を開始",
+    "marketsButton": "市場を見る"
+  }
+}

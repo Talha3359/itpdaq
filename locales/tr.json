@@ -1,0 +1,21 @@
+{
+  "nav": {
+    "markets": "Piyasalar",
+    "stocks": "Hisse Senetleri",
+    "etfs": "ETF'ler",
+    "crypto": "Kripto",
+    "learn": "Öğren",
+    "pricing": "Fiyatlandırma",
+    "login": "Giriş Yap",
+    "signup": "Kaydol",
+    "logout": "Çıkış Yap",
+    "dashboard": "Kontrol Paneli",
+    "profile": "Profil"
+  },
+  "hero": {
+    "title": "Daha akıllıca yatırım yapın",
+    "subtitle": "Kapsamlı yatırım ve ticaret platformunuz. Piyasaları keşfedin, portföyler oluşturun ve finansal hedeflerinize ulaşın.",
+    "startButton": "Keşfe başla",
+    "marketsButton": "Piyasaları görüntüle"
+  }
+}

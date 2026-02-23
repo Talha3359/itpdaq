@@ -1,0 +1,21 @@
+{
+  "nav": {
+    "markets": "Markten",
+    "stocks": "Aandelen",
+    "etfs": "ETF's",
+    "crypto": "Crypto",
+    "learn": "Leren",
+    "pricing": "Prijzen",
+    "login": "Inloggen",
+    "signup": "Registreren",
+    "logout": "Uitloggen",
+    "dashboard": "Dashboard",
+    "profile": "Profiel"
+  },
+  "hero": {
+    "title": "Investeer slimmer met",
+    "subtitle": "Uw uitgebreide investerings- en handelsplatform. Verken markten, bouw portefeuilles en bereik uw financiële doelen.",
+    "startButton": "Begin met verkennen",
+    "marketsButton": "Bekijk markten"
+  }
+}

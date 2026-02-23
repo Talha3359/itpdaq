@@ -1,0 +1,21 @@
+{
+  "nav": {
+    "markets": "Marknader",
+    "stocks": "Aktier",
+    "etfs": "ETFer",
+    "crypto": "Krypto",
+    "learn": "Lära sig",
+    "pricing": "Prissättning",
+    "login": "Logga in",
+    "signup": "Registrera",
+    "logout": "Logga ut",
+    "dashboard": "Dashboard",
+    "profile": "Profil"
+  },
+  "hero": {
+    "title": "Investera smartare med",
+    "subtitle": "Din omfattande investerings- och handelsplattform. Utforska marknader, bygg portföljer och uppnå dina finansiella mål.",
+    "startButton": "Börja utforska",
+    "marketsButton": "Visa marknader"
+  }
+}

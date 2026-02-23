@@ -1,0 +1,21 @@
+{
+  "nav": {
+    "markets": "市场",
+    "stocks": "股票",
+    "etfs": "ETF",
+    "crypto": "加密货币",
+    "learn": "学习",
+    "pricing": "价格",
+    "login": "登录",
+    "signup": "注册",
+    "logout": "退出",
+    "dashboard": "仪表板",
+    "profile": "个人资料"
+  },
+  "hero": {
+    "title": "更聪明地投资",
+    "subtitle": "您的综合投资和交易平台。探索市场、构建投资组合并实现您的财务目标。",
+    "startButton": "开始探索",
+    "marketsButton": "查看市场"
+  }
+}

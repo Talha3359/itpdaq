@@ -1,0 +1,21 @@
+{
+  "nav": {
+    "markets": "Markets",
+    "stocks": "Stocks",
+    "etfs": "ETFs",
+    "crypto": "Crypto",
+    "learn": "Learn",
+    "pricing": "Pricing",
+    "login": "Login",
+    "signup": "Sign Up",
+    "logout": "Logout",
+    "dashboard": "Dashboard",
+    "profile": "Profile"
+  },
+  "hero": {
+    "title": "Invest Smarter with",
+    "subtitle": "Your comprehensive investment and trading platform. Explore markets, build portfolios, and achieve your financial goals.",
+    "startButton": "Start Exploring",
+    "marketsButton": "View Markets"
+  }
+}

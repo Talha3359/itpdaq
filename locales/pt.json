@@ -1,0 +1,21 @@
+{
+  "nav": {
+    "markets": "Mercados",
+    "stocks": "Ações",
+    "etfs": "ETFs",
+    "crypto": "Cripto",
+    "learn": "Aprender",
+    "pricing": "Preços",
+    "login": "Entrar",
+    "signup": "Registrar",
+    "logout": "Sair",
+    "dashboard": "Painel",
+    "profile": "Perfil"
+  },
+  "hero": {
+    "title": "Invista de forma mais inteligente com",
+    "subtitle": "Sua plataforma abrangente de investimento e negociação. Explore mercados, construa portfólios e alcance seus objetivos financeiros.",
+    "startButton": "Começar a explorar",
+    "marketsButton": "Ver mercados"
+  }
+}

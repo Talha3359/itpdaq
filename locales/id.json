@@ -1,0 +1,21 @@
+{
+  "nav": {
+    "markets": "Pasar",
+    "stocks": "Saham",
+    "etfs": "ETF",
+    "crypto": "Kripto",
+    "learn": "Belajar",
+    "pricing": "Harga",
+    "login": "Masuk",
+    "signup": "Daftar",
+    "logout": "Keluar",
+    "dashboard": "Dasbor",
+    "profile": "Profil"
+  },
+  "hero": {
+    "title": "Investasi Lebih Cerdas dengan",
+    "subtitle": "Platform investasi dan perdagangan komprehensif Anda. Jelajahi pasar, bangun portofolio, dan capai tujuan keuangan Anda.",
+    "startButton": "Mulai Menjelajah",
+    "marketsButton": "Lihat Pasar"
+  }
+}

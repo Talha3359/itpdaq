@@ -1,0 +1,21 @@
+{
+  "nav": {
+    "markets": "Rynki",
+    "stocks": "Akcje",
+    "etfs": "ETF-y",
+    "crypto": "Krypto",
+    "learn": "Ucz się",
+    "pricing": "Cennik",
+    "login": "Zaloguj się",
+    "signup": "Zarejestruj się",
+    "logout": "Wyloguj",
+    "dashboard": "Panel",
+    "profile": "Profil"
+  },
+  "hero": {
+    "title": "Inwestuj mądrzej z",
+    "subtitle": "Twoja kompleksowa platforma inwestycyjna i handlowa. Eksploruj rynki, buduj portfele i osiągaj cele finansowe.",
+    "startButton": "Zacznij eksplorować",
+    "marketsButton": "Zobacz rynki"
+  }
+}

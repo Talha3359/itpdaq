@@ -1,0 +1,21 @@
+{
+  "nav": {
+    "markets": "Thị trường",
+    "stocks": "Cổ phiếu",
+    "etfs": "ETF",
+    "crypto": "Tiền mã hóa",
+    "learn": "Học tập",
+    "pricing": "Bảng giá",
+    "login": "Đăng nhập",
+    "signup": "Đăng ký",
+    "logout": "Đăng xuất",
+    "dashboard": "Bảng điều khiển",
+    "profile": "Hồ sơ"
+  },
+  "hero": {
+    "title": "Đầu tư thông minh hơn với",
+    "subtitle": "Nền tảng đầu tư và giao dịch toàn diện của bạn. Khám phá thị trường, xây dựng danh mục đầu tư và đạt được mục tiêu tài chính.",
+    "startButton": "Bắt đầu khám phá",
+    "marketsButton": "Xem thị trường"
+  }
+}
